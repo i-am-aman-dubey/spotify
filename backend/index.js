@@ -4,6 +4,7 @@ import connectDb from "./database/db.js";
 import cookieParser from "cookie-parser";
 import cloudinary from "cloudinary";
 import path from "path";
+import cors from "cors";
 
 dotenv.config()
 cloudinary.v2.config({
@@ -18,6 +19,13 @@ const app = express();
 const port = process.env.PORT
 // useing middlewares//
 app.use(express.json())
+app.use(cors({
+    origin: [
+        "http://localhost:5173",
+        "https://YOUR_NETLIFY_SITE.netlify.app"
+    ],
+    credentials: true
+}));
 app.use(cookieParser())
 
 //importing routes//

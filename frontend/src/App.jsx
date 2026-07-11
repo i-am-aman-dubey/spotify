@@ -5,7 +5,7 @@ import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import Register from './pages/Register';
 import { UserData } from './context/User';
 import Loading from './components/Loading';
-import Admin from './pages/admin';
+import Admin from './pages/Admin';
 import PlayList from './pages/PlayList';
 import Album from './pages/Album';
 

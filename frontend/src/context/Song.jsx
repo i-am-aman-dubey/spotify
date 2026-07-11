@@ -3,6 +3,7 @@ import { createContext, useContext, useEffect, useState } from "react";
 import toast from "react-hot-toast";
 
 const SongContext = createContext();
+axios.defaults.withCredentials = true;
 
 export const SongProvider = ({ children }) => {
     const [songs, setSongs] = useState([]);
